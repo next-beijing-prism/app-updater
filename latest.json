@@ -1,27 +1,35 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T00:00:00+08:00",
+  "updatedAt": "2026-11-29T00:30:00+08:00",
   "mobile": {
     "appId": "com.prism.startrack.beijing",
     "name": "星轨计划·北京",
-    "version": "1.2.2.8",
-    "versionCode": 1229,
-    "releaseDate": "2026-11-28",
+    "version": "2.0.0.0-beta-1",
+    "versionCode": 1250,
+    "releaseDate": "2026-11-29",
     "minSupportedVersion": "0.5.0",
-    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/stable/StarTrack-Beijing_1.2.2.8_1229.apk",
+    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta-1_1250.apk",
     "sourceUrl": "https://github.com/next-beijing-prism/app-updater",
     "notes": [
       {
-        "type": "improve",
-        "text": "配线图改为 Canvas 自绘引擎，拖动与缩放明显更顺滑，放大后依然清晰"
+        "type": "feature",
+        "text": "全新视觉「站牌志 · SIGNWAY」：纸白底、墨黑字、站牌红强调，硬朗描边与表格化数字，首页、工具、资讯、地图、我的、关于全部重新排版"
       },
       {
-        "type": "fix",
-        "text": "修复部分道岔、站徽被画粗或糊成黑团的问题"
+        "type": "feature",
+        "text": "新增「界面风格」设置：可随时在「站牌志」与「星轨 Axis」两套风格间切换，选择保存在本地，启动时优先读取"
       },
       {
         "type": "improve",
-        "text": "进入配线图时默认居中到天安门城楼"
+        "text": "星轨 Axis 风格保留原有排版与首页轮播动画，切换后即时生效"
+      },
+      {
+        "type": "feature",
+        "text": "关于页新增「界面视觉」，展示当前设计语言名称与版本"
+      },
+      {
+        "type": "feature",
+        "text": "版本 2.0.0.0-beta-1（1250）：全新视觉与界面风格切换"
       }
     ]
   },
