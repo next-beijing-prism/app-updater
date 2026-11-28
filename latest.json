@@ -1,36 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T00:30:00+08:00",
+  "updatedAt": "2026-11-29T01:20:00+08:00",
   "mobile": {
     "appId": "com.prism.startrack.beijing",
     "name": "星轨计划·北京",
-    "version": "2.0.0.0-beta-1",
-    "versionCode": 1250,
+    "version": "2.0.0.0-beta-2",
+    "versionCode": 1251,
     "releaseDate": "2026-11-29",
     "minSupportedVersion": "0.5.0",
-    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta-1_1250.apk",
+    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta-2_1251.apk",
     "sourceUrl": "https://github.com/next-beijing-prism/app-updater",
     "notes": [
-      {
-        "type": "feature",
-        "text": "全新视觉「站牌志 · SIGNWAY」：纸白底、墨黑字、站牌红强调，硬朗描边与表格化数字，首页、工具、资讯、地图、我的、关于全部重新排版"
-      },
-      {
-        "type": "feature",
-        "text": "新增「界面风格」设置：可随时在「站牌志」与「星轨 Axis」两套风格间切换，选择保存在本地，启动时优先读取"
-      },
-      {
-        "type": "improve",
-        "text": "星轨 Axis 风格保留原有排版与首页轮播动画，切换后即时生效"
-      },
-      {
-        "type": "feature",
-        "text": "关于页新增「界面视觉」，展示当前设计语言名称与版本"
-      },
-      {
-        "type": "feature",
-        "text": "版本 2.0.0.0-beta-1（1250）：全新视觉与界面风格切换"
-      }
+      { "type": "feature", "text": "全新多色 Tabbar 图标：每套皮肤融合对应线路灵感生成专属插画" },
+      { "type": "fix",    "text": "底部导航高亮 Pill 圆角统一为 999rpx" },
+      { "type": "feature", "text": "设置页新增搜索" },
+      { "type": "feature", "text": "版本 2.0.0.0-beta-2（1251）" }
     ]
   },
   "desktop": {
@@ -41,10 +25,7 @@
     "downloadUrl": "",
     "sourceUrl": "https://github.com/next-beijing-prism/app-updater",
     "notes": [
-      {
-        "type": "feature",
-        "text": "新增基于 GitHub 的版本更新检测，支持自动下载安装包"
-      }
+      { "type": "feature", "text": "新增基于 GitHub 的版本更新检测，支持自动下载安装包" }
     ]
   }
 }
