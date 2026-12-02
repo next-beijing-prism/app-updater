@@ -1,23 +1,24 @@
 {
   "schemaVersion": 1,
-  "version": "2.0.0.0-beta-2",
-  "versionCode": 1251,
-  "updatedAt": "2026-11-29",
+  "version": "2.0.0.0-beta4",
+  "versionCode": 1256,
+  "updatedAt": "2026-12-02",
   "mobile": {
     "appId": "com.prism.startrack.beijing",
     "name": "星轨计划·北京",
-    "version": "2.0.0.0-beta-2",
-    "versionCode": 1251,
-    "releaseDate": "2026-11-29",
+    "version": "2.0.0.0-beta4",
+    "versionCode": 1256,
+    "releaseDate": "2026-12-02",
     "minSupportedVersion": "0.5.0",
-    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta-2_1251.apk",
+    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta4_1256.apk",
     "sourceUrl": "https://github.com/next-beijing-prism/app-updater",
     "notes": [
-      { "type": "feature", "text": "全新多色 Tabbar 图标：每套皮肤（站牌志 / 星轨 / 导向牌 / 中轴 / 金台 / 青穹）融合对应地铁线路灵感生成专属插画，形状随皮肤变化（直角站牌 / 拱形光晕 / 灯箱箭头 / 双线印章 / 金檐铜钱 / 网格坐标），30 枚完全不同" },
-      { "type": "fix",    "text": "底部导航高亮 Pill 圆角与 LiquidGlass 导航胶囊统一为 999rpx，恢复胶囊一致轮廓" },
-      { "type": "feature", "text": "设置页新增搜索：顶部 pill 形搜索栏按名称 / 分组 / 关键词检索，结果点击直达对应设置项" },
-      { "type": "improve", "text": "图标以 data:image/svg+xml 内嵌，构建不依赖静态资源复制，Tauri 打包 100% 可见" },
-      { "type": "feature", "text": "内测 2.0.0.0-beta-2（1251）：仅内测渠道可收到，正式版仍为 1.2.2.8" }
+      { "type": "feature", "text": "全新卡片卡面系统：内置 106 张交通卡卡面，卡片按交通卡标准比例 85.6 × 53.98 展示，卡面仅保留卡号与余额，更好看也更清爽" },
+      { "type": "feature", "text": "卡片详情支持更换卡面：可按城市或卡名搜索内置卡面，也可一键按发卡信息自动匹配，选择结果随卡片保存" },
+      { "type": "improve", "text": "卡面图片全部转为 WebP，安装包体积明显缩小，加载与切换更轻快" },
+      { "type": "improve", "text": "配线图引擎正式命名为「星图引擎 StarMap」，配线图信息面板同步展示引擎与渲染信息" },
+      { "type": "improve", "text": "移除进入配线图前的性能提示弹窗，点击工具后直接进入" },
+      { "type": "feature", "text": "内测 2.0.0.0-beta4（1256）：仅内测渠道可收到，正式版仍为 1.2.2.8" }
     ]
   }
 }
