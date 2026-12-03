@@ -1,21 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T12:00:00+08:00",
+  "updatedAt": "2026-12-03T16:20:00+08:00",
   "mobile": {
     "appId": "com.prism.startrack.beijing",
     "name": "星轨计划·北京",
-    "version": "2.0.0.0-beta4",
-    "versionCode": 1256,
-    "releaseDate": "2026-12-02",
+    "version": "2.0.0.0-beta5",
+    "versionCode": 1257,
+    "releaseDate": "2026-12-03",
     "minSupportedVersion": "0.5.0",
-    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta4_1256.apk",
+    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta5_1257.apk",
     "sourceUrl": "https://github.com/next-beijing-prism/app-updater",
     "notes": [
-      { "type": "feature", "text": "全新卡片卡面系统：内置 106 张交通卡卡面，按交通卡比例展示，仅保留卡号与余额" },
-      { "type": "feature", "text": "卡片详情支持搜索更换卡面，也可按发卡信息自动匹配" },
-      { "type": "improve", "text": "卡面图片全面转为 WebP，安装包体积明显缩小" },
-      { "type": "improve", "text": "配线图引擎命名为「星图引擎 StarMap」，移除进入前的性能提示" },
-      { "type": "feature", "text": "版本 2.0.0.0-beta4（1256）" }
+      { "type": "feature", "text": "收藏支持云端同步：页面收藏与资讯收藏登录后自动合并，换设备也不丢" },
+      { "type": "feature", "text": "收藏页新增「分类 / 最近」排序切换，最近收藏按时间混排" },
+      { "type": "feature", "text": "设置新增字号调节，资讯正文可按需放大" },
+      { "type": "improve", "text": "缓存管理改为真实统计，清理时只清缓存，收藏与设置不受影响" },
+      { "type": "improve", "text": "时刻表、票价页展示数据更新日期与来源，数据过旧会提示" },
+      { "type": "improve", "text": "卡面图片懒加载，列表滚动更省内存更流畅" },
+      { "type": "improve", "text": "自动检查更新开关真正生效，可关闭启动时的版本检查" },
+      { "type": "feature", "text": "版本 2.0.0.0-beta5（1257）" }
     ]
   },
   "desktop": {
