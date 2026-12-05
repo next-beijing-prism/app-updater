@@ -1,24 +1,52 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T13:40:00+08:00",
+  "updatedAt": "2026-12-05T13:55:15+08:00",
   "mobile": {
     "appId": "com.prism.startrack.beijing",
     "name": "星轨计划·北京",
-    "version": "2.0.0.0-beta8",
-    "versionCode": 1260,
+    "version": "2.0.0.0-beta9",
+    "versionCode": 1261,
     "releaseDate": "2026-12-05",
     "minSupportedVersion": "0.5.0",
-    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta8_1260.apk",
+    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta9_1261.apk",
     "sourceUrl": "https://github.com/next-beijing-prism/app-updater",
     "notes": [
-      { "type": "feature", "text": "全新设计理念「星轨导视」：有据、有用、有度，对齐苹果 HIG 设计原则" },
-      { "type": "feature", "text": "六套皮肤 × 明暗模式全部通过 WCAG 2.1 AA 对比度验收（原 27 项不达标全修复）" },
-      { "type": "feature", "text": "无障碍基线：纯图标按钮补齐读屏标签，返回键与按钮 88rpx 最小点击区" },
-      { "type": "feature", "text": "设置新增「减弱动效」开关：凝胶形变与过渡动画全局降级，App 端同样生效" },
-      { "type": "feature", "text": "全局字号缩放：设置调整字号后全应用文字同步缩放，不再局限阅读页" },
-      { "type": "improve", "text": "主题相关写死颜色统一映射主题令牌，皮肤切换不再出现颜色漂移" },
-      { "type": "fix", "text": "修复固安等公交卡被误判为金融 IC 卡：空 PBOC 结果不再提前返回，界面与导出改标「公交钱包」" },
-      { "type": "feature", "text": "版本 2.0.0.0-beta8（1260）" }
+      {
+        "type": "feature",
+        "text": "全新设计理念「星轨导视」：有据、有用、有度，对齐苹果 HIG 设计原则"
+      },
+      {
+        "type": "feature",
+        "text": "六套皮肤 × 明暗模式全部通过 WCAG 2.1 AA 对比度验收（原 27 项不达标全修复）"
+      },
+      {
+        "type": "feature",
+        "text": "无障碍基线：纯图标按钮补齐读屏标签，返回键与按钮 88rpx 最小点击区"
+      },
+      {
+        "type": "feature",
+        "text": "设置新增「减弱动效」开关：凝胶形变与过渡动画全局降级，App 端同样生效"
+      },
+      {
+        "type": "feature",
+        "text": "全局字号缩放：设置调整字号后全应用文字同步缩放，不再局限阅读页"
+      },
+      {
+        "type": "improve",
+        "text": "主题相关写死颜色统一映射主题令牌，皮肤切换不再出现颜色漂移"
+      },
+      {
+        "type": "fix",
+        "text": "修复固安等公交卡被误判为金融 IC 卡：空 PBOC 结果不再提前返回，界面与导出改标「公交钱包」"
+      },
+      {
+        "type": "feature",
+        "text": "我的卡片列表也显示卡面背景，与常用卡视觉统一"
+      },
+      {
+        "type": "feature",
+        "text": "内测 2.0.0.0-beta9（1261）：仅内测渠道可收到，正式版仍为 1.2.2.8"
+      }
     ]
   },
   "desktop": {
@@ -29,7 +57,10 @@
     "downloadUrl": "",
     "sourceUrl": "https://github.com/next-beijing-prism/app-updater",
     "notes": [
-      { "type": "feature", "text": "新增基于 GitHub 的版本更新检测，支持自动下载安装包" }
+      {
+        "type": "feature",
+        "text": "新增基于 GitHub 的版本更新检测，支持自动下载安装包"
+      }
     ]
   }
 }
