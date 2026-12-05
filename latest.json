@@ -1,20 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T12:20:00+08:00",
+  "updatedAt": "2026-12-05T13:40:00+08:00",
   "mobile": {
     "appId": "com.prism.startrack.beijing",
     "name": "星轨计划·北京",
-    "version": "2.0.0.0-beta7",
-    "versionCode": 1259,
+    "version": "2.0.0.0-beta8",
+    "versionCode": 1260,
     "releaseDate": "2026-12-05",
     "minSupportedVersion": "0.5.0",
-    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta7_1259.apk",
+    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta8_1260.apk",
     "sourceUrl": "https://github.com/next-beijing-prism/app-updater",
     "notes": [
-      { "type": "feature", "text": "新增地方单标卡读取：深圳通、岭南通、武汉通、天府通、苏州市民卡" },
-      { "type": "feature", "text": "支持北京 BMAC 与北京互通卡，BMAC 可解析卡内充值流水" },
-      { "type": "improve", "text": "交通联合 / PBOC 识别失败后自动探测地方卡，读卡结果可保存进卡包" },
-      { "type": "feature", "text": "版本 2.0.0.0-beta7（1259）" }
+      { "type": "feature", "text": "全新设计理念「星轨导视」：有据、有用、有度，对齐苹果 HIG 设计原则" },
+      { "type": "feature", "text": "六套皮肤 × 明暗模式全部通过 WCAG 2.1 AA 对比度验收（原 27 项不达标全修复）" },
+      { "type": "feature", "text": "无障碍基线：纯图标按钮补齐读屏标签，返回键与按钮 88rpx 最小点击区" },
+      { "type": "feature", "text": "设置新增「减弱动效」开关：凝胶形变与过渡动画全局降级，App 端同样生效" },
+      { "type": "feature", "text": "全局字号缩放：设置调整字号后全应用文字同步缩放，不再局限阅读页" },
+      { "type": "improve", "text": "主题相关写死颜色统一映射主题令牌，皮肤切换不再出现颜色漂移" },
+      { "type": "fix", "text": "修复固安等公交卡被误判为金融 IC 卡：空 PBOC 结果不再提前返回，界面与导出改标「公交钱包」" },
+      { "type": "feature", "text": "版本 2.0.0.0-beta8（1260）" }
     ]
   },
   "desktop": {
