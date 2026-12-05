@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T18:00:00+08:00",
+  "updatedAt": "2026-12-05T12:20:00+08:00",
   "mobile": {
     "appId": "com.prism.startrack.beijing",
     "name": "星轨计划·北京",
-    "version": "2.0.0.0-beta6",
-    "versionCode": 1258,
-    "releaseDate": "2026-12-03",
+    "version": "2.0.0.0-beta7",
+    "versionCode": 1259,
+    "releaseDate": "2026-12-05",
     "minSupportedVersion": "0.5.0",
-    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta6_1258.apk",
+    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta7_1259.apk",
     "sourceUrl": "https://github.com/next-beijing-prism/app-updater",
     "notes": [
-      { "type": "feature", "text": "卡面库扩充至 81 张，补齐各城市交通联合与住建部版本" },
-      { "type": "improve", "text": "卡面匹配改为按卡片类型、城市与发卡机构综合评分，TU 卡不会再错配到 CU 卡面" },
-      { "type": "feature", "text": "更换卡面支持按「交通联合 / 住建部」筛选，缩略图显示类型标签" },
-      { "type": "feature", "text": "版本 2.0.0.0-beta6（1258）" }
+      { "type": "feature", "text": "新增地方单标卡读取：深圳通、岭南通、武汉通、天府通、苏州市民卡" },
+      { "type": "feature", "text": "支持北京 BMAC 与北京互通卡，BMAC 可解析卡内充值流水" },
+      { "type": "improve", "text": "交通联合 / PBOC 识别失败后自动探测地方卡，读卡结果可保存进卡包" },
+      { "type": "feature", "text": "版本 2.0.0.0-beta7（1259）" }
     ]
   },
   "desktop": {
