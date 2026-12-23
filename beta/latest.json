@@ -1,41 +1,45 @@
 {
   "schemaVersion": 1,
-  "version": "2.0.0.0-beta11",
-  "versionCode": 1263,
-  "updatedAt": "2026-12-06",
+  "version": "2.0.0.0-beta12",
+  "versionCode": 1264,
+  "updatedAt": "2026-12-23",
   "mobile": {
     "appId": "com.prism.startrack.beijing",
     "name": "星轨计划·北京",
-    "version": "2.0.0.0-beta11",
-    "versionCode": 1263,
-    "releaseDate": "2026-12-06",
+    "version": "2.0.0.0-beta12",
+    "versionCode": 1264,
+    "releaseDate": "2026-12-23",
     "minSupportedVersion": "0.5.0",
-    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta11_1263.apk",
+    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta12_1264.apk",
     "sourceUrl": "https://github.com/next-beijing-prism/app-updater",
     "notes": [
       {
         "type": "feature",
-        "text": "线路地图接入22号线（平谷线）：Pantone 1767C 官方粉色，红庙至平谷全程可见"
+        "text": "线路地图全面升级：线网几何改为官方线路图走向，线宽、站点圆标、换乘双箭头、线路标牌与站名光晕绘制规格与参考线路图一致，初始视图按官方基准居中展示"
       },
       {
         "type": "feature",
-        "text": "全网地图线段正交化：统一横平竖直/45度走向，对齐官方线路图风格"
+        "text": "线路地图支持 中 / 中英 / EN 三态语言切换，站名与线路标牌全量绘制，放大后显示双语"
       },
       {
         "type": "feature",
-        "text": "换乘站全新样式：白底黑环 + 内嵌所跨线路色圆点"
+        "text": "线路地图控件、选点引导、站点弹窗与状态条接入液态玻璃材质，手势操作期间自动降级保证流畅"
       },
       {
         "type": "feature",
-        "text": "22号线时刻表同款视图：站台牌、横排线路图、快车/冀段徽标、编辑中横幅"
+        "text": "修复线路地图偶发无法打开：初始化增加尺寸重试、异常兜底与重新加载入口，并监听容器尺寸变化自适应重绘"
       },
       {
         "type": "feature",
-        "text": "TrafArch 调色板校准全网线路颜色（90 处）"
+        "text": "红庙站接入 14 号线换乘，可与 22 号线站内换乘，线路图、路线规划与票价同步支持"
       },
       {
-        "type": "note",
-        "text": "22号线站序/快车停站为推测，以官方开通信息为准"
+        "type": "feature",
+        "text": "卡片读卡扩展支持住建部 CPU 卡、FeliCa（八达通 / 深圳通 / Suica）与 MIFARE Classic 扇区转储"
+      },
+      {
+        "type": "improve",
+        "text": "线路地图与动态运行图接入六套皮肤：底图与控件跟随皮肤和明暗模式实时切换"
       }
     ]
   }
