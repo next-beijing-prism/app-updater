@@ -1,19 +1,54 @@
 {
-  "version": "1.2.2.8",
-  "versionCode": 1229,
-  "updatedAt": "2026-11-28",
+  "schemaVersion": 1,
+  "version": "2.0.0.0",
+  "versionCode": 1500,
+  "updatedAt": "2026-12-24",
   "mobile": {
     "appId": "com.prism.startrack.beijing",
     "name": "星轨计划·北京",
-    "version": "1.2.2.8",
-    "versionCode": 1229,
-    "releaseDate": "2026-11-28",
-    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/stable/StarTrack-Beijing_1.2.2.8_1229.apk",
+    "version": "2.0.0.0",
+    "versionCode": 1500,
+    "releaseDate": "2026-12-24",
+    "minSupportedVersion": "0.5.0",
+    "downloadUrl": "https://github.com/next-beijing-prism/app-updater/releases/download/v2.0.0.0/StarTrack-Beijing_2.0.0.0_1500.apk",
     "sourceUrl": "https://github.com/next-beijing-prism/app-updater",
     "notes": [
-      { "type": "improve", "text": "配线图改为 Canvas 自绘引擎，拖动与缩放明显更顺滑，放大后依然清晰" },
-      { "type": "fix", "text": "修复部分道岔、站徽被画粗或糊成黑团的问题" },
-      { "type": "improve", "text": "进入配线图时默认居中到天安门城楼" }
+      {
+        "type": "feature",
+        "text": "全新 2.0 界面与六套主题：站牌志、星轨、导向牌、中轴、金台、青穹，配套液态玻璃材质与页面切换动效"
+      },
+      {
+        "type": "feature",
+        "text": "线路地图全面升级：按官方线路图重绘线网几何，支持中 / 中英 / EN 三态与六套皮肤；22 号线按新线路图重排，红庙站接入 14 号线与 22 号线换乘"
+      },
+      {
+        "type": "feature",
+        "text": "望京西站 17 号线开通并支持换乘：13、15、17 号线站内换乘，线路图、线路信息、路线规划与票价同步更新"
+      },
+      {
+        "type": "feature",
+        "text": "线路信息全新升级：接入北京全量线路数据（43 条线路），支持站点、换乘、参数、车辆与发展历程查看，并内嵌本地线路图；首页搜索支持站点与线路直达"
+      },
+      {
+        "type": "feature",
+        "text": "新增「我的历史」并重设计「我的」页；工具箱与线路地图支持自定义常用工具，卡片系统新增 106 张交通卡卡面与换卡面功能"
+      },
+      {
+        "type": "feature",
+        "text": "读卡扩展支持住建部 CPU 卡、FeliCa（八达通 / 深圳通 / Suica）与 MIFARE Classic；动态运行图新增时间轴精细调节、多档倍速与高峰 / 首末班快捷时刻"
+      },
+      {
+        "type": "improve",
+        "text": "地图页隐藏「远期规划」入口，欢迎引导与设置页隐藏字号调整入口，已有字号设置继续兼容"
+      },
+      {
+        "type": "fix",
+        "text": "更新检测优先比较 versionCode，修复同主版本内测迭代无法识别更新的问题"
+      },
+      {
+        "type": "fix",
+        "text": "修复线路地图拖拽缩放时站名消失、偶发无法打开、欢迎页隐藏导航栏未捕获失败与测试页步骤偏移等问题"
+      }
     ]
   }
 }
