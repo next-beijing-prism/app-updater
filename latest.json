@@ -1,53 +1,29 @@
 {
   "schemaVersion": 1,
-  "version": "2.0.0.0",
-  "versionCode": 1500,
-  "updatedAt": "2026-12-24",
+  "version": "2.0.0.0-beta100",
+  "versionCode": 1501,
+  "updatedAt": "2026-12-25",
   "mobile": {
     "appId": "com.prism.startrack.beijing",
     "name": "星轨计划·北京",
-    "version": "2.0.0.0",
-    "versionCode": 1500,
-    "releaseDate": "2026-12-24",
+    "version": "2.0.0.0-beta100",
+    "versionCode": 1501,
+    "releaseDate": "2026-12-25",
     "minSupportedVersion": "0.5.0",
-    "downloadUrl": "https://github.com/next-beijing-prism/app-updater/releases/download/v2.0.0.0/StarTrack-Beijing_2.0.0.0_1500.apk",
+    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta100_1501.apk",
     "sourceUrl": "https://github.com/next-beijing-prism/app-updater",
     "notes": [
       {
         "type": "feature",
-        "text": "全新 2.0 界面与六套主题：站牌志、星轨、导向牌、中轴、金台、青穹，配套液态玻璃材质与页面切换动效"
+        "text": "新增星轨社区：管理码解锁后可在资讯页查看并智能合并社区话题，支持绑定社区用户名、编辑个人资料与拉取社区公开资料"
       },
       {
         "type": "feature",
-        "text": "线路地图全面升级：按官方线路图重绘线网几何，支持中 / 中英 / EN 三态与六套皮肤；22 号线按新线路图重排，红庙站接入 14 号线与 22 号线换乘"
+        "text": "Android App 支持原生内嵌打开星轨社区：App 顶栏完全接管返回、社区导航、发布话题、账号登录与刷新，并隐藏论坛自带头部"
       },
       {
         "type": "feature",
-        "text": "望京西站 17 号线开通并支持换乘：13、15、17 号线站内换乘，线路图、线路信息、路线规划与票价同步更新"
-      },
-      {
-        "type": "feature",
-        "text": "线路信息全新升级：接入北京全量线路数据（43 条线路），支持站点、换乘、参数、车辆与发展历程查看，并内嵌本地线路图；首页搜索支持站点与线路直达"
-      },
-      {
-        "type": "feature",
-        "text": "新增「我的历史」并重设计「我的」页；工具箱与线路地图支持自定义常用工具，卡片系统新增 106 张交通卡卡面与换卡面功能"
-      },
-      {
-        "type": "feature",
-        "text": "读卡扩展支持住建部 CPU 卡、FeliCa（八达通 / 深圳通 / Suica）与 MIFARE Classic；动态运行图新增时间轴精细调节、多档倍速与高峰 / 首末班快捷时刻"
-      },
-      {
-        "type": "improve",
-        "text": "地图页隐藏「远期规划」入口，欢迎引导与设置页隐藏字号调整入口，已有字号设置继续兼容"
-      },
-      {
-        "type": "fix",
-        "text": "更新检测优先比较 versionCode，修复同主版本内测迭代无法识别更新的问题"
-      },
-      {
-        "type": "fix",
-        "text": "修复线路地图拖拽缩放时站名消失、偶发无法打开、欢迎页隐藏导航栏未捕获失败与测试页步骤偏移等问题"
+        "text": "「我的」页新增管理员 JSON 配置与完整档案同步：支持将资料、成长数据、收藏、历史、常用工具、新闻收藏、交通卡与设置同步到自建后端并拉取恢复（不含密码与令牌）"
       }
     ]
   },
