@@ -1,29 +1,37 @@
 {
   "schemaVersion": 1,
-  "version": "2.0.0.0-beta100",
-  "versionCode": 1501,
+  "version": "2.0.0.0-beta101",
+  "versionCode": 1502,
   "updatedAt": "2026-12-25",
   "mobile": {
     "appId": "com.prism.startrack.beijing",
     "name": "星轨计划·北京",
-    "version": "2.0.0.0-beta100",
-    "versionCode": 1501,
+    "version": "2.0.0.0-beta101",
+    "versionCode": 1502,
     "releaseDate": "2026-12-25",
     "minSupportedVersion": "0.5.0",
-    "downloadUrl": "https://github.com/next-beijing-prism/app-updater/releases/download/v2.0.0.0-beta100/StarTrack-Beijing_2.0.0.0-beta100_1501.apk",
+    "downloadUrl": "https://github.com/next-beijing-prism/app-updater/releases/download/v2.0.0.0-beta101/StarTrack-Beijing_2.0.0.0-beta101_1502.apk",
     "sourceUrl": "https://github.com/next-beijing-prism/app-updater",
     "notes": [
       {
         "type": "feature",
-        "text": "新增星轨社区：管理码解锁后可在资讯页查看并智能合并社区话题，支持绑定社区用户名、编辑个人资料与拉取社区公开资料"
+        "text": "星轨社区全面公开：资讯页可直接浏览并合并社区话题，设置页内可绑定社区账号、编辑资料、拉取资料与同步完整档案，社区资料并入「我的」顶部账户卡"
       },
       {
-        "type": "feature",
-        "text": "Android App 支持原生内嵌打开星轨社区：App 顶栏完全接管返回、社区导航、发布话题、账号登录与刷新，并隐藏论坛自带头部"
+        "type": "improve",
+        "text": "Android 星轨社区内嵌页 UI 与 App 整体统一：原生顶栏跟随皮肤与明暗模式，精简为返回 + 居中标题 + 发布话题 + 更多底部菜单"
       },
       {
-        "type": "feature",
-        "text": "「我的」页新增管理员 JSON 配置与完整档案同步：支持将资料、成长数据、收藏、历史、常用工具、新闻收藏、交通卡与设置同步到自建后端并拉取恢复（不含密码与令牌）"
+        "type": "improve",
+        "text": "论坛网页注入完整 App 主题样式：话题列表、分类卡片、正文、按钮、输入框、菜单弹层与用户页均随当前皮肤、圆角与字号变化"
+      },
+      {
+        "type": "fix",
+        "text": "重做论坛内嵌页加载失败状态：App 风格错误卡片、重试、用浏览器打开与返回社区首页入口"
+      },
+      {
+        "type": "fix",
+        "text": "修复论坛内嵌页顶部按钮过多、标题可误触跳转首页与页面样式割裂的问题"
       }
     ]
   }
