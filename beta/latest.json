@@ -1,37 +1,29 @@
 {
   "schemaVersion": 1,
-  "version": "2.0.0.0-beta13",
-  "versionCode": 1265,
-  "updatedAt": "2026-12-23",
+  "version": "2.0.0.0-beta100",
+  "versionCode": 1501,
+  "updatedAt": "2026-12-25",
   "mobile": {
     "appId": "com.prism.startrack.beijing",
     "name": "星轨计划·北京",
-    "version": "2.0.0.0-beta13",
-    "versionCode": 1265,
-    "releaseDate": "2026-12-23",
+    "version": "2.0.0.0-beta100",
+    "versionCode": 1501,
+    "releaseDate": "2026-12-25",
     "minSupportedVersion": "0.5.0",
-    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta13_1265.apk",
+    "downloadUrl": "https://raw.githubusercontent.com/next-beijing-prism/app-updater/main/beta/StarTrack-Beijing_2.0.0.0-beta100_1501.apk",
     "sourceUrl": "https://github.com/next-beijing-prism/app-updater",
     "notes": [
       {
         "type": "feature",
-        "text": "新增「我的历史」：统一记录资讯、线路时刻表、车站、路线规划与工具/攻略入口，支持按日期分组、类型筛选、单条删除与清空，记录仅保存在本机"
+        "text": "新增星轨社区：管理码解锁后可在资讯页查看并智能合并社区话题，支持绑定社区用户名、编辑个人资料与拉取社区公开资料"
       },
       {
         "type": "feature",
-        "text": "重设计「我的」页：账户卡整合登录与出行数据，收藏、卡包、历史、主题与皮肤改为快捷宫格，其余入口精简为分组列表"
+        "text": "Android App 支持原生内嵌打开星轨社区：App 顶栏完全接管返回、社区导航、发布话题、账号登录与刷新，并隐藏论坛自带头部"
       },
       {
         "type": "feature",
-        "text": "首页搜索新增站点与线路：可直接搜索站名、线路名或线路号，点击车站结果直达对应线路时刻表并定位该站，点击线路结果进入线路时刻表"
-      },
-      {
-        "type": "feature",
-        "text": "工具箱与线路地图支持自定义常用工具：两页顶部常用区可编辑增删并本机持久化，地图页默认常用为路线规划与线路地图，非用户自定义常用工具统一以横条卡片展示"
-      },
-      {
-        "type": "fix",
-        "text": "修复线路地图拖拽、缩放与动画帧刷新时站名文字消失的问题"
+        "text": "「我的」页新增管理员 JSON 配置与完整档案同步：支持将资料、成长数据、收藏、历史、常用工具、新闻收藏、交通卡与设置同步到自建后端并拉取恢复（不含密码与令牌）"
       }
     ]
   }
