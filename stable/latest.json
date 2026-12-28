@@ -1,53 +1,41 @@
 {
   "schemaVersion": 1,
-  "version": "2.0.1.0",
-  "versionCode": 1505,
+  "version": "2.0.2.0",
+  "versionCode": 1506,
   "updatedAt": "2026-12-28",
   "mobile": {
     "appId": "com.prism.startrack.beijing",
     "name": "星轨计划·北京",
-    "version": "2.0.1.0",
-    "versionCode": 1505,
+    "version": "2.0.2.0",
+    "versionCode": 1506,
     "releaseDate": "2026-12-28",
     "minSupportedVersion": "0.5.0",
-    "downloadUrl": "https://github.com/next-beijing-prism/app-updater/releases/download/v2.0.1.0/StarTrack-Beijing_2.0.1.0_1505.apk",
+    "downloadUrl": "https://github.com/next-beijing-prism/app-updater/releases/download/v2.0.2.0/StarTrack-Beijing_2.0.2.0_1506.apk",
     "sourceUrl": "https://github.com/next-beijing-prism/app-updater",
     "notes": [
       {
-        "type": "feature",
-        "text": "界面推倒重建为「北京站牌」设计语言：深海军蓝 + 信号红 + 轴线蓝，卡片、按钮、分区标题与页头统一为站牌面板、站名牌与线路色条造型，首页动态图以站牌框呈现"
-      },
-      {
-        "type": "feature",
-        "text": "底部导航改为白色伸缩胶囊：未选中只露图标，当前页被海军蓝胶囊托住露出名字，支持按住滑动切换，资讯未读以角标提示"
-      },
-      {
-        "type": "feature",
-        "text": "卡片展开过场：首页、工具、地图、资讯、我的五页的入口卡片带着图标与纸张造型放大为全屏详情，返回时缩回原格子"
-      },
-      {
-        "type": "feature",
-        "text": "设置页精简合并为外观与体验、网络与更新、星轨社区、关于与支持、开发者与维护五组；开关换成弹性开关，按下时滑块朝去向探出，落定才缩回原宽"
+        "type": "improve",
+        "text": "界面动态图改用 WebP（约 8.6 MB → 1.75 MB），并对配线图、应用图标、Logo 与重复数据做压缩去重，资源体积明显缩减"
       },
       {
         "type": "improve",
-        "text": "顶部导航改为白色液态玻璃胶囊，页面标签弹性伸缩；功能页返回键与功能按钮统一为白圆钮，下拉后不再有整条白色背景"
-      },
-      {
-        "type": "improve",
-        "text": "页面切换改为无缝过场：短距视差滑入 + 交叉淡入 + 微模糊消散，背景与导航全程连续"
-      },
-      {
-        "type": "improve",
-        "text": "配线图更新为最新版 MTR2 线网图，线路与站点信息同步最新开通情况"
-      },
-      {
-        "type": "improve",
-        "text": "构建提速：构建入口直连 uni CLI 并关闭警告刷屏，Node 内存上限提升，大目录不再被反复扫描"
+        "text": "动态运行图时刻表切换为精简压缩数据（约 9.67 MB → 2.92 MB），运行时无损解码，加载更快"
       },
       {
         "type": "fix",
-        "text": "修复弹性开关滑块不滑动、关不掉的问题；修复卡片展开返回时缩小动画被系统返回滑动盖住看不见的问题"
+        "text": "修复动态运行图在时刻表包含 22 号线时页面卡在「加载中」的问题，地图未收录的线路会自动跳过"
+      },
+      {
+        "type": "improve",
+        "text": "页面与资源目录统一为英文命名（line-info / photo-spots / network-map / future-plan / suburban / wiring-diagram），配线图引擎随目录一并归档"
+      },
+      {
+        "type": "improve",
+        "text": "全局样式与数据进一步归并整理，构建配置跳过无关大目录，构建速度更快"
+      },
+      {
+        "type": "improve",
+        "text": "退出登录时清理本地头像缓存，避免切换账号复用旧头像；同步更新时刻表数据日期"
       }
     ]
   }
